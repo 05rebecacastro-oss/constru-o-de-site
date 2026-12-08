@@ -1,11 +1,87 @@
-*{
-    font-family: Arial, Helvetica, sans-serif;
-}
-body{
-    display: flex;  
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    margin: 0;
+    padding: 0;
+    color: #333;
 }
 
-header{
+header {
+    background-color: #007cb6;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header h2 {
+    font-size: 20px;
+    font-weight: normal;
+}
+
+hr {
+    border: 1px solid #66cfff;
+}
+
+p {
+    text-align: center;
+    margin: 25px;
+}
+
+h4 {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+ul {
+    list-style: none;
+    text-align: center;
+    padding: 100;
+    color: #0077b6;
+    margin: 10px;
     
-    
+}
+
+li {
+    display: inline-block;
+    margin: 10px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    background-color: #0096c7;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+a:hover {
+    background-color: #023e8a;
+}
+
+img {
+    display: block;
+    width: 80%;
+    max-width: 900px;
+    margin: 30px auto;
+    border-radius: 12px;
+}
+
+ol {
+    background-color: #e0f7fa;
+    padding: 20px 40px;
+    width: 250px;
+    border-radius: 10px;
+}
+
+ol li {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    color: #0077b6;
+    margin: 10px;
 }
