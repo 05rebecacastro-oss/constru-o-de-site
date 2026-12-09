@@ -1,9 +1,13 @@
-<DOCTYPE! html>
-    <html>
+<!DOCTYPE html>
+    <html lang="pt-BR">
         <head>
             <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
             <title>:: SERGIPETur - </title>
             <link rel="stylesheet" href="css/estilo.css">
+            <link rel="manifest" href="manifest.json">
+            <meta name="theme-color" content="#ffffff">
+            <meta name="apple-mobile-web-app-capable" content="yes">
         </head>
         <body>
             <header>
@@ -16,19 +20,27 @@
             e o Museu da gente Sergipana. Contudo. não é só na captal que ha atrações. Veja a seguir outros pontos que<br />
             Sergipe tem a oferecer aos turistas</p>
             <ol>
-            <p><li>Praia do Saco: Localizada no sul de Sergipe, famosa por suas águas cristalinas, dunas e passeios de buggy<br />
-            fica 70 km de Aracaju e oferece paisagens paradisiacas, com coqueiros formações rochosas e dunas de areia</li></p>
-            <p><li>Cânions do São Francisco: Um impressionante cânion no Rio são francisco, com passeios de barco e paisagens<br /> 
-            Sergipe e Alagoas, são uma atração imperdivel para quem visita a região de piranhas, banhada pelo Rio Francisco</li></p>
-            <p><li>Cidade de São Cristovão: São Cristovão é berço da cultura sergipana e se destaca peça diversidade artistica<br />
-            artes, artesanato, teatro e outras manifestações estão presentes na cidade, que é considerada um celeiro de..</li></p>
+                <li>Praia do Saco: Localizada no sul de Sergipe, famosa por suas águas cristalinas, dunas e passeios de buggy<br />
+                fica 70 km de Aracaju e oferece paisagens paradisiacas, com coqueiros formações rochosas e dunas de areia</li>
+                <li>Cânions do São Francisco: Um impressionante cânion no Rio são francisco, com passeios de barco e paisagens<br /> 
+                Sergipe e Alagoas, são uma atração imperdivel para quem visita a região de piranhas, banhada pelo Rio Francisco</li>
+                <li>Cidade de São Cristovão: São Cristovão é berço da cultura sergipana e se destaca peça diversidade artistica<br />
+                artes, artesanato, teatro e outras manifestações estão presentes na cidade, que é considerada um celeiro de..</li>
             </ol>
 
-            <img src="https://www.jornaldacidade.net/uploads/2022/03/30/noticias/327438.jpg">
+            <img src="https://www.jornaldacidade.net/uploads/2022/03/30/noticias/327438.jpg" alt="Ponto turístico de Sergipe">
 
             <hr>
 
-            <a href="Home.html">Voltar para a pagina inicial</a>
+            <a href="index.html">Voltar para a pagina inicial</a>
+            <script>
+                if ("serviceWorker" in navigator) {
+                    window.addEventListener("load", () => {
+                        navigator.serviceWorker.register("./service-worker.js")
+                            .then(() => console.log("Aplicativo preparado!"))
+                            .catch((erro) => console.error("Erro no PWA:", erro));
+                    });
+                }
+        </script>
         </body>
     </html>
-</DOCTYPE>

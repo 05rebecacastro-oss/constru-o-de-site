@@ -40,7 +40,7 @@ h4 {
 ul {
     list-style: none;
     text-align: center;
-    padding: 100;
+    padding: 0;
     color: #0077b6;
     margin: 10px;
     
@@ -68,18 +68,22 @@ img {
     display: block;
     width: 80%;
     max-width: 900px;
+    height: auto;
     margin: 30px auto;
-    border-radius: 12px;
+    border-radius: 0;
 }
 
 ol {
     background-color: #e0f7fa;
     padding: 20px 40px;
     width: 250px;
+    max-width: calc(100% - 40px);
+    box-sizing: border-box;
     border-radius: 10px;
 }
 
 ol li {
+    display: list-item;
     font-family: Arial, sans-serif;
     font-size: 18px;
     color: #0077b6;

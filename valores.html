@@ -1,16 +1,19 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
     <head>
-        <meta charset=""UTF-8>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title> ::SERGIPETur: Site Oficial </title>
         <link rel="stylesheet" href="css/estilo.css">
+        <link rel="manifest" href="manifest.json">
+        <meta name="theme-color" content="#ffffff">
+        <meta name="apple-mobile-web-app-capable" content="yes">
     </head>
     <body>
-        <p><h1>SERGIPETur: SUA MELHOR VIAGEM!</h1></P>
+        <h1>SERGIPETur: SUA MELHOR VIAGEM!</h1>
         <hr>
-        <p><h2>VALORES </h2></p>
+        <h2>VALORES </h2>
 
-            <p>
         <h4>Veja abaixo a nossa tabela de preços</h4>
         <hr>
         <table border="1">
@@ -33,5 +36,15 @@
                 <td>PB</td><td>JOÂO PESSOA</td><td>7.850,50</td>
             </tr>
         </table>
+        <a href="index.html">Voltar para a pagina inicial</a>
+        <script>
+            if ("serviceWorker" in navigator) {
+                window.addEventListener("load", () => {
+                    navigator.serviceWorker.register("./service-worker.js")
+                        .then(() => console.log("Aplicativo preparado!"))
+                        .catch((erro) => console.error("Erro no PWA:", erro));
+                });
+            }
+        </script>
     </body>
 </html>

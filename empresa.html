@@ -1,9 +1,13 @@
-<DOCTYPE! html>
-    <html>
+<!DOCTYPE html>
+    <html lang="pt-BR">
         <head>
             <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
             <title>:: SERGIPETur - Empresa</title>
             <link rel="stylesheet" href="css/estilo.css">
+            <link rel="manifest" href="manifest.json">
+            <meta name="theme-color" content="#ffffff">
+            <meta name="apple-mobile-web-app-capable" content="yes">
         </head>
         <body>
            <header>
@@ -22,7 +26,15 @@
                 <li>Respeito</li>
                 <li>Personalização</li>
             </ol>
-            <a href="Home.html">Voltar pra pagina inicial</a>
+            <a href="index.html">Voltar pra pagina inicial</a>
+            <script>
+                if ("serviceWorker" in navigator) {
+                    window.addEventListener("load", () => {
+                        navigator.serviceWorker.register("./service-worker.js")
+                            .then(() => console.log("Aplicativo preparado!"))
+                            .catch((erro) => console.error("Erro no PWA:", erro));
+                    });
+                }
+            </script>
         </body>
     </html>
-</DOCTYPE>
